@@ -1,1 +1,1 @@
-Assignment 3: 3 Program - Triangle, FizzBuzz, & Chessboard
+Assignment 3: 3 Programs - Triangle, FizzBuzz, & Chessboard
